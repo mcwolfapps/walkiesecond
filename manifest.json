@@ -1,0 +1,35 @@
+
+{
+  "short_name": "TALKIE-CM",
+  "name": "TALKIE-CM: Radio Táctica",
+  "description": "Sistema de comunicación por radio walkie-talkie con radar de proximidad.",
+  "id": "talkie-cm-v1",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#10b981",
+  "orientation": "portrait",
+  "categories": ["communication", "utilities"],
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/944/944459.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/944/944459.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Unirse a Canal",
+      "short_name": "Unirse",
+      "url": "./index.html?action=scan",
+      "icons": [{ "src": "https://cdn-icons-png.flaticon.com/512/944/944459.png", "sizes": "192x192" }]
+    }
+  ]
+}
